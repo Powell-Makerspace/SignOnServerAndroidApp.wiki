@@ -5,13 +5,15 @@ The purpose of this application is to create an application to record and track 
 
 ## UI Structure
 This section is designed to give a guideline for how the User Interface should be laid out for user navigation.  Each sub-bullet represents an option on that page that can be selected.
-* Welcome Window
-  * Arriving Window
+* Welcome
+  * Arriving
     * Individual
       * New Member
       * Returning Member
+        * Purpose
     * Group
       * New Group
       * Returning Group
+        * Purpose
   * Leaving Window
     * List of Active members
